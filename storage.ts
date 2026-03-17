@@ -1,4 +1,4 @@
-import { type User, type InsertUser, type CarouselSlide, type Service, type Benefit, type ContactInfo, type SiteContent } from "@shared/schema";
+import { type User, type InsertUser, type CarouselSlide, type Service, type Benefit, type ContactInfo, type SiteContent } from "./schemas";
 import { randomUUID } from "crypto";
 
 export interface IStorage {
@@ -165,7 +165,7 @@ export class MemStorage implements IStorage {
   async getContactInfo(): Promise<ContactInfo> {
     return this.contactInfo;
   }
-
+ 
   async getAboutText(): Promise<string> {
     return this.aboutText;
   }

@@ -1,5 +1,5 @@
 import { Container, Row, Col, Spinner } from 'react-bootstrap';
-import { useAppSelector } from '../store/hooks';
+import { useAppSelector } from './hooks';
 
 export function AboutSection() {
   const { aboutText, isLoading } = useAppSelector((state) => state.content);

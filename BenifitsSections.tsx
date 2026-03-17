@@ -1,6 +1,5 @@
-import { Container, Row, Col, Spinner } from 'react-bootstrap';
-import { useAppSelector } from '../store/hooks';
-import { Card, CardContent } from '@/components/ui/card';
+import { Container, Row, Col, Spinner, Card } from 'react-bootstrap';
+import { useAppSelector } from './hooks';
 
 export function BenefitsSection() {
   const { benefits, isLoading } = useAppSelector((state) => state.content);
@@ -72,7 +71,7 @@ export function BenefitsSection() {
                   }}
                   data-testid={`card-benefit-${benefit.id}`}
                 >
-                  <CardContent className="p-4">
+                  <Card.Body className="p-4">
                     <div 
                       className="d-inline-flex align-items-center justify-content-center rounded-circle mb-4"
                       style={{
@@ -109,7 +108,7 @@ export function BenefitsSection() {
                     >
                       {benefit.description}
                     </p>
-                  </CardContent>
+                  </Card.Body>
                 </Card>
               </Col>
             ))}

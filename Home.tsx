@@ -1,13 +1,13 @@
 import { useEffect } from 'react';
-import { useAppDispatch, useAppSelector } from '../store/hooks';
-import { fetchSlides } from '../store/slices/carouselSlice';
-import { fetchSiteContent } from '../store/slices/contentSlice';
-import Navigation from '../components/Navigation';
-import HeroCarousel from '../components/HeroCarousel';
-import AboutSection from '../components/AboutSection';
-import ServicesSection from '../components/ServicesSection';
-import BenefitsSection from '../components/BenefitsSection';
-import Footer from '../components/Footer';
+import { useAppDispatch, useAppSelector } from './hooks';
+//import { fetchSlides } from './coursalSlice';
+//import { fetchSiteContent } from './contentSlice';
+import Navigation from './Navigation';
+import HeroCarousel from './HeroCoursel';
+import AboutSection from './AboutSection';
+import ServicesSection from './ServicesSections';
+import BenefitsSection from './BenifitsSections';
+import Footer from './Fotter';
 import { Spinner } from 'react-bootstrap';
 
 export function Home() {
@@ -18,8 +18,8 @@ export function Home() {
   const services = useAppSelector((state) => state.content.services);
 
   useEffect(() => {
-    dispatch(fetchSlides());
-    dispatch(fetchSiteContent());
+    // dispatch(fetchSlides());
+    // dispatch(fetchSiteContent());
   }, [dispatch]);
 
   const isInitialLoading = (carouselLoading || contentLoading) && 
@@ -54,7 +54,7 @@ export function Home() {
               color: 'hsl(210, 10%, 25%)',
             }}
           >
-            RAISE ABACUS
+          Sagar Bhure
           </h2>
           <Spinner 
             animation="border" 

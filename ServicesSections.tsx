@@ -1,7 +1,5 @@
-import { Container, Row, Col, Spinner } from 'react-bootstrap';
-import { useAppSelector } from '../store/hooks';
-import { Card, CardContent } from '@/components/ui/card';
-import { Button } from '@/components/ui/button';
+import { Container, Row, Col, Spinner, Card, Button } from 'react-bootstrap';
+import { useAppSelector } from './hooks';
 
 export function ServicesSection() {
   const { services, isLoading } = useAppSelector((state) => state.content);
@@ -109,7 +107,7 @@ export function ServicesSection() {
                     </div>
                   </div>
                   
-                  <CardContent className="p-4">
+                  <Card.Body className="p-4">
                     <h3 
                       className="h4 fw-bold mb-2"
                       style={{ 
@@ -153,7 +151,7 @@ export function ServicesSection() {
                       Learn More
                       <i className="bi bi-arrow-right ms-2"></i>
                     </Button>
-                  </CardContent>
+                  </Card.Body>
                 </Card>
               </Col>
             ))}

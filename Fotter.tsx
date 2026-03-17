@@ -1,5 +1,5 @@
 import { Container, Row, Col } from 'react-bootstrap';
-import { useAppSelector } from '../store/hooks';
+import { useAppSelector } from './hooks';
 
 const quickLinks = [
   { label: 'Home', href: '#home' },

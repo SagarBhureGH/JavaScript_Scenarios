@@ -1,8 +1,7 @@
 import { useEffect, useCallback } from 'react';
-import { Carousel, Container, Spinner } from 'react-bootstrap';
-import { useAppDispatch, useAppSelector } from '../store/hooks';
-import { setActiveIndex, nextSlide, setAutoPlaying } from '../store/slices/carouselSlice';
-import { Button } from '@/components/ui/button';
+import { Carousel, Container, Spinner, Button } from 'react-bootstrap';
+import { useAppDispatch, useAppSelector } from './hooks';
+import { setActiveIndex, nextSlide, setAutoPlaying } from './coursalSlice';
 
 export function HeroCarousel() {
   const dispatch = useAppDispatch();

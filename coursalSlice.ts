@@ -1,5 +1,5 @@
 import { createSlice, createAsyncThunk, PayloadAction } from '@reduxjs/toolkit';
-import type { CarouselSlide } from '@shared/schema';
+import type { CarouselSlide } from './schemas';
 
 interface CarouselState {
   slides: CarouselSlide[];

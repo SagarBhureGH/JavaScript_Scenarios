@@ -1,7 +1,7 @@
 import { useEffect } from 'react';
 import { Navbar, Nav, Container } from 'react-bootstrap';
-import { useAppDispatch, useAppSelector } from '../store/hooks';
-import { setIsScrolled, setMobileMenuOpen } from '../store/slices/uiSlice';
+import { useAppDispatch, useAppSelector } from './hooks';
+import { setIsScrolled, setMobileMenuOpen } from './uiSlice';
 
 const navLinks = [
   { id: 'home', label: 'Home', href: '#home' },

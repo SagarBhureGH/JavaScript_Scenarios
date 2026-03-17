@@ -1,7 +1,7 @@
 import { configureStore } from '@reduxjs/toolkit';
-import carouselReducer from './slices/carouselSlice';
-import contentReducer from './slices/contentSlice';
-import uiReducer from './slices/uiSlice';
+import carouselReducer from './coursalSlice';
+import contentReducer from './contentSlice';
+import uiReducer from './uiSlice';
 
 export const store = configureStore({
   reducer: {

@@ -1,5 +1,5 @@
 import { createSlice, createAsyncThunk, PayloadAction } from '@reduxjs/toolkit';
-import type { Service, Benefit, ContactInfo, SiteContent } from '@shared/schema';
+import type { Service, Benefit, ContactInfo, SiteContent } from './schemas';
 
 interface ContentState {
   services: Service[];
